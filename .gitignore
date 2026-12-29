@@ -1,0 +1,4 @@
+bin/
+logs/
+*.zip
+/m42_v*.png

@@ -1,0 +1,9 @@
+﻿# M42 Controller V2.1.4 macro library
+Id=2
+Name=连打
+AutoDelay=0
+Trigger=release
+Count=1
+E=M|down|L|0
+E=D|delay|60|0
+E=M|up|L|0

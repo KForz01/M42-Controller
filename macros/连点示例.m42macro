@@ -1,0 +1,9 @@
+﻿# M42 Controller V2.1.3 macro library
+Id=1
+Name=连点示例
+AutoDelay=1
+Trigger=count
+Count=5
+E=M|down|L|0
+E=M|up|L|40
+E=D|delay|60|0
