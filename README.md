@@ -1,3 +1,5 @@
+> 想使用自定义灯效键的话，需要先刷 `FirmwareV2` 里的固件。
+
 # M42 Controller V2.3.4
 
 Xtrfy M42 鼠标配置工具使用说明。
